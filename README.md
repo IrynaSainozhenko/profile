@@ -33,8 +33,8 @@
 
 ### Technologies & Frameworks
 
-[![Jira](https://img.shields.io/badge/jira-black?style=for-the-badge&logo=jira)](https://hub.docker.com/u/irynasainozhenko)
-[![Docker](https://img.shields.io/badge/docker-black?style=for-the-badge&logo=docker)](https://hub.docker.com/u/irynasainozhenko)
+[![Jira](https://img.shields.io/badge/jira-black?style=for-the-badge&logo=jira)](https://hub.docker.com/irynasainozhenko)
+[![Docker](https://img.shields.io/badge/docker-black?style=for-the-badge&logo=docker)](https://hub.docker.com/irynasainozhenko)
 [![RestAuured](https://img.shields.io/badge/rest_assured-black?style=for-the-badge&logo=rest_assured)](https://github.com/irynasainozhenko)
 [![TestLink](https://img.shields.io/badge/testlink-black?style=for-the-badge&logo=testlink)](https://github.com/irynasainozhenko)
 [![TestNG](https://img.shields.io/badge/testng-black?style=for-the-badge&logo=testng)](https://github.com/irynasainozhenko)
